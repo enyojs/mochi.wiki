@@ -48,7 +48,7 @@ Components
 | Progress bar item | A progress indicator that appears as a list item |
 | Slider | A progress slider (e.g. as used in volume controls) |
 | Dual progress slider | A dual progress slider (e.g. in YouTube, display what's currently playing and what's buffering) |
-| ***Graphics* **| |
+| ***Graphics***| |
 | Badge | Number count that appears on top of an icon |
 | ***Layout*** | |
 | Panel | Common application layouts |
