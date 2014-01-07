@@ -21,8 +21,8 @@ Components
 | Rich text | An input control supporting rich text entry (see [Input) |
 | Text area | A multi-line region for input |
 | Search field | Input field that accepts text for filtering or searching |
-| ***Containers* **| |
-| Header] | Title area for a scene; may contain controls. |
+| ***Containers***| |
+| Header | Title area for a scene; may contain controls. |
 | Footer | Footer for a scene; typically contains controls. |
 | Toolbar | A horizontal control containing UI controls |
 | Light Collapsible Divider | A collapsible divider |
