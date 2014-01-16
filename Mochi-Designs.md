@@ -3,7 +3,7 @@ Components
 | Component | Description | Red lines | Wireframes | Sample or Jira |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | ***Controls*** | | | | |
-| Button | A control that invokes an action | | | |
+| Button | A control that invokes an action | | | [sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ButtonSample.html) |
 | Icon Button | Graphical control that invokes an action | | | |
 | Toggle button | A control that looks like a switch with labels for two states| | | |
 | Checkbox | A box that shows or hides a checkmark when selected | | | |
