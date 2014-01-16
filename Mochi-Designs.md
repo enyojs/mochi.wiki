@@ -1,6 +1,6 @@
 Components
 
-| Component | Description | Red lines | Wireframes | Sample or Jira |
+| Component | Description | Red lines | Comps | Sample or Jira |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | ***Controls*** | | | | |
 | Button | A control that invokes an action | | | [sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ButtonSample.html) |
