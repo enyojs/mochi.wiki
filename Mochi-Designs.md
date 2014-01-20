@@ -17,21 +17,21 @@ Components
 | Addressing Widget | A method for selecting contacts | | | [ENYO-1608](https://enyojs.atlassian.net/browse/ENYO-1608) |
 | Image Edit | A method for cropping or resizing an image | | | [ENYO-3747](https://enyojs.atlassian.net/browse/ENYO-3747) |
 | ***Inputs*** | | | | |
-| Input | A text box | | | |
-| Rich text | An input control supporting rich text entry (see [Input) | | | |
-| Text area | A multi-line region for input | | | |
-| Search field | Input field that accepts text for filtering or searching | | | |
+| Input | A text box | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
+| Rich text | An input control supporting rich text entry (see [Input) | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
+| Text area | A multi-line region for input | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
+| Search field | Input field that accepts text for filtering or searching | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
 | ***Containers***| | | | |
-| Header | Title area for a scene; may contain controls. | | | |
-| Footer | Footer for a scene; typically contains controls. | | | |
-| Toolbar | A horizontal control containing UI controls | | | |
-| Light Collapsible Divider | A collapsible divider | | | |
-| Heavy Collapsible Divider | A collapsible drawer (aka accordion) | | | |
-| Navigable Divider | Pinned dividers that auto-scroll content when tapped | | | |
-| Groupbox | A list container | | | |
-| Contextual pop-up | A container that displays content over other content; Appears near the point of initiation| | | |
-| Shade pop-up | A container that slides down from the top of the screen. Appears over other content. | | | |
-| Tool tip | A method for presenting contextual information on mouse hover | | | |
+| Header | Title area for a scene; may contain controls. | | | [Header sample](http://nebula.palm.com/enyojs/lib/mochi/samples/HeaderSample.html) |
+| Footer | Footer for a scene; typically contains controls. | | | [ENYO-1501](https://enyojs.atlassian.net/browse/ENYO-1501) |
+| Toolbar | A horizontal control containing UI controls | | | [ENYO-3748](https://enyojs.atlassian.net/browse/ENYO-3748) |
+| Light Collapsible Divider | A collapsible divider | | | [ENYO-1435](https://enyojs.atlassian.net/browse/ENYO-1435) |
+| Heavy Collapsible Divider | A collapsible drawer (aka accordion) | | | [ENYO-1052](https://enyojs.atlassian.net/browse/ENYO-1052) |
+| Navigable Divider | Pinned dividers that auto-scroll content when tapped | | | [ENYO-1577](https://enyojs.atlassian.net/browse/ENYO-1577) |
+| Groupbox | A list container | | | [ENYO-1051](https://enyojs.atlassian.net/browse/ENYO-1051) |
+| Contextual pop-up | A container that displays content over other content; Appears near the point of initiation| | | [Contextual popup sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ContextualPopupSample.html) |
+| Shade pop-up | A container that slides down from the top of the screen. Appears over other content. | | | [ENYO-3749](https://enyojs.atlassian.net/browse/ENYO-3749) |
+| Tool tip | A method for presenting contextual information on mouse hover | | | [ENYO-862](https://enyojs.atlassian.net/browse/ENYO-862) |
 | ***Lists*** | | | | |
 | List | A list of items, includes behavior for: scrolling, reordering, multiselect, filtering, pull-down (eg to refresh), jumping (alpha or other category), lazy loading, with dividers, individual list items (standard, swipe-able, draggable, editable, expandable) | | | |
 | Horizontal List | Horizontal list; includes carousels. | | | |
