@@ -9,11 +9,11 @@ Components
 | Checkbox | A box that shows or hides a checkmark when selected | | | |
 | Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | |
 | View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | |
-| Tabs | A selection method for navigating between multiple panels/screens | | | |
+| Tabs | A selection method for navigating between multiple panels/screens | | | [ENYO-3746](https://enyojs.atlassian.net/browse/ENYO-3746) |
 | Slider | A control that presents a range of selection options in the form of a horizontal slider and control knob | | | |
 | Date, Time, Number Picker | A method for selecting a value such as integers, dates, or time. | | | |
 | Picker | A method for selecting between a discreet set of values. Selection state is saved. | | | |
-| Menu | A method for selecting between a discreet set of values. Selection state is not saved. | | | |
+| Menu | A method for selecting between a discreet set of values. Selection state is not saved. | | | [ENYO-860](https://enyojs.atlassian.net/browse/ENYO-860) |
 | Addressing Widget | A method for selecting contacts | | | |
 | Image Edit | A method for cropping or resizing an image | | | |
 | ***Inputs*** | | | | |
