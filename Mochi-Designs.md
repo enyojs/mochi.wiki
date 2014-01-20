@@ -25,7 +25,7 @@ Components
 | Header | Title area for a scene; may contain controls. | | | [Header sample](http://nebula.palm.com/enyojs/lib/mochi/samples/HeaderSample.html) |
 | Footer | Footer for a scene; typically contains controls. | | | [ENYO-1501](https://enyojs.atlassian.net/browse/ENYO-1501) |
 | Toolbar | A horizontal control containing UI controls | | | [ENYO-3748](https://enyojs.atlassian.net/browse/ENYO-3748) |
-| Light Collapsible Divider | A collapsible divider | | | [ENYO-1435](https://enyojs.atlassian.net/browse/ENYO-1435) |
+| Light Collapsible Divider | A collapsible divider | | | [ENYO-1439](https://enyojs.atlassian.net/browse/ENYO-1439) |
 | Heavy Collapsible Divider | A collapsible drawer (aka accordion) | | | [ENYO-1052](https://enyojs.atlassian.net/browse/ENYO-1052) |
 | Navigable Divider | Pinned dividers that auto-scroll content when tapped | | | [ENYO-1577](https://enyojs.atlassian.net/browse/ENYO-1577) |
 | Groupbox | A list container | | | [ENYO-1051](https://enyojs.atlassian.net/browse/ENYO-1051) |
@@ -33,13 +33,13 @@ Components
 | Shade pop-up | A container that slides down from the top of the screen. Appears over other content. | | | [ENYO-3749](https://enyojs.atlassian.net/browse/ENYO-3749) |
 | Tool tip | A method for presenting contextual information on mouse hover | | | [ENYO-862](https://enyojs.atlassian.net/browse/ENYO-862) |
 | ***Lists*** | | | | |
-| List | A list of items, includes behavior for: scrolling, reordering, multiselect, filtering, pull-down (eg to refresh), jumping (alpha or other category), lazy loading, with dividers, individual list items (standard, swipe-able, draggable, editable, expandable) | | | |
-| Horizontal List | Horizontal list; includes carousels. | | | |
-| Divider | A method for dividing a list; Dividers can be A-Z or labeled. | | | |
-| Scroll fade | A visual element within a list that indicates scrollability | | | |
-| Scroll indicator | Visual affordance indicating position within a list or grid _(combine with scroll bar?)_ | | | |
-| Scrollbar | A method for scrolling a list | | | |
-| Selected List Item | Selected state for an List Item | | | |
+| List | A list of items, includes behavior for: scrolling, reordering, multiselect, filtering, pull-down (eg to refresh), jumping (alpha or other category), lazy loading, with dividers, individual list items (standard, swipe-able, draggable, editable, expandable) | | | [ENYO-1149](https://enyojs.atlassian.net/browse/ENYO-1149) |
+| Horizontal List | Horizontal list; includes carousels. | | | [ENYO-1578](https://enyojs.atlassian.net/browse/ENYO-1578) |
+| Divider | A method for dividing a list; Dividers can be A-Z or labeled. | | | [ENYO-1435](https://enyojs.atlassian.net/browse/ENYO-1435) |
+| Scroll fade | A visual element within a list that indicates scrollability | | | [ENYO-1738](https://enyojs.atlassian.net/browse/ENYO-1738) |
+| Scroll indicator | Visual affordance indicating position within a list or grid _(combine with scroll bar?)_ | | | [ENYO-3750](https://enyojs.atlassian.net/browse/ENYO-3750) |
+| Scrollbar | A method for scrolling a list | | | [ENYO-1579](https://enyojs.atlassian.net/browse/ENYO-1579) |
+| Selected List Item | Selected state for an List Item | | | [ENYO-1739](https://enyojs.atlassian.net/browse/ENYO-1739) |
 | ***Progress*** | | | | |
 | Spinner | An indicator for activity state. Two sizes: large, small | | | |
 | Activity button | A button containing a small spinner | | | |
