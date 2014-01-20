@@ -3,10 +3,10 @@ Components
 | Component | Description | Red lines | Comps | Sample or Jira |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | ***Controls*** | | | | |
-| Button | A control that invokes an action | | | [sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ButtonSample.html) |
-| Icon Button | Graphical control that invokes an action | | | |
-| Toggle button | A control that looks like a switch with labels for two states| | | |
-| Checkbox | A box that shows or hides a checkmark when selected | | | |
+| Button | A control that invokes an action | | | [Button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ButtonSample.html) |
+| Icon Button | Graphical control that invokes an action | | | [Icon button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/IconButtonSample.html) |
+| Toggle button | A control that looks like a switch with labels for two states| | | [Toggle button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ToggleButtonSample.html) |
+| Checkbox | A box that shows or hides a checkmark when selected | | | [Checkbox sample](http://nebula.palm.com/enyojs/lib/mochi/samples/CheckboxSample.html) |
 | Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | |
 | View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | |
 | Tabs | A selection method for navigating between multiple panels/screens | | | [ENYO-3746](https://enyojs.atlassian.net/browse/ENYO-3746) |
