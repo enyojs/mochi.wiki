@@ -7,15 +7,15 @@ Components
 | Icon Button | Graphical control that invokes an action | | | [Icon button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/IconButtonSample.html) |
 | Toggle button | A control that looks like a switch with labels for two states| | | [Toggle button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ToggleButtonSample.html) |
 | Checkbox | A box that shows or hides a checkmark when selected | | | [Checkbox sample](http://nebula.palm.com/enyojs/lib/mochi/samples/CheckboxSample.html) |
-| Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | |
-| View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | |
+| Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | [Radio button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/RadioButtonSample.html) |
+| View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | [View selector sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ViewSelectButtonSample.html) |
 | Tabs | A selection method for navigating between multiple panels/screens | | | [ENYO-3746](https://enyojs.atlassian.net/browse/ENYO-3746) |
-| Slider | A control that presents a range of selection options in the form of a horizontal slider and control knob | | | |
-| Date, Time, Number Picker | A method for selecting a value such as integers, dates, or time. | | | |
-| Picker | A method for selecting between a discreet set of values. Selection state is saved. | | | |
+| Slider | A control that presents a range of selection options in the form of a horizontal slider and control knob | | | [Slider sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SliderSample.html) |
+| Date, Time, Number Picker | A method for selecting a value such as integers, dates, or time. | | | [ENYO-804](https://enyojs.atlassian.net/browse/ENYO-804) |
+| Picker | A method for selecting between a discreet set of values. Selection state is saved. | | | [ENYO-861](https://enyojs.atlassian.net/browse/ENYO-861) |
 | Menu | A method for selecting between a discreet set of values. Selection state is not saved. | | | [ENYO-860](https://enyojs.atlassian.net/browse/ENYO-860) |
-| Addressing Widget | A method for selecting contacts | | | |
-| Image Edit | A method for cropping or resizing an image | | | |
+| Addressing Widget | A method for selecting contacts | | | [ENYO-1608](https://enyojs.atlassian.net/browse/ENYO-1608) |
+| Image Edit | A method for cropping or resizing an image | | | [ENYO-3747](https://enyojs.atlassian.net/browse/ENYO-3747) |
 | ***Inputs*** | | | | |
 | Input | A text box | | | |
 | Rich text | An input control supporting rich text entry (see [Input) | | | |
