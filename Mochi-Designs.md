@@ -41,15 +41,15 @@ Components
 | Scrollbar | A method for scrolling a list | | | [ENYO-1579](https://enyojs.atlassian.net/browse/ENYO-1579) |
 | Selected List Item | Selected state for an List Item | | | [ENYO-1739](https://enyojs.atlassian.net/browse/ENYO-1739) |
 | ***Progress*** | | | | |
-| Spinner | An indicator for activity state. Two sizes: large, small | | | |
-| Activity button | A button containing a small spinner | | | |
-| Progress bar | A control that shows the current progress of a process in a horizontal bar | | | |
-| Progress button | A control that shows the progress of a process within a button. The button provides controls for pausing and resuming the process | | | |
-| Progress bar item | A progress indicator that appears as a list item | | | |
-| Slider | A progress slider (e.g. as used in volume controls) | | | |
-| Dual progress slider | A dual progress slider (e.g. in YouTube, display what's currently playing and what's buffering) | | | |
+| Spinner | An indicator for activity state. Two sizes: large, small | | | [Spinner sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SpinnerSample.html) |
+| Activity button | A button containing a small spinner | | | [ENYO-1414](https://enyojs.atlassian.net/browse/ENYO-1414) |
+| Progress bar | A control that shows the current progress of a process in a horizontal bar | | | [Progress bar sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ProgressSample.html) |
+| Progress button | A control that shows the progress of a process within a button. The button provides controls for pausing and resuming the process | | | [ENYO-816](https://enyojs.atlassian.net/browse/ENYO-816) |
+| Progress bar item | A progress indicator that appears as a list item | | | [ENYO-815](https://enyojs.atlassian.net/browse/ENYO-815) |
+| Slider | A progress slider (e.g. as used in volume controls) | | | [Slider sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SliderSample.html) |
+| Dual progress slider | A dual progress slider (e.g. in YouTube, display what's currently playing and what's buffering) | | | [ENYO-1067](https://enyojs.atlassian.net/browse/ENYO-1067) |
 | ***Graphics***| | | | |
-| Badge | Number count that appears on top of an icon | | | |
+| Badge | Number count that appears on top of an icon | | | [Badge sample](http://nebula.palm.com/enyojs/lib/mochi/samples/BadgeSample.html) |
 | ***Layout*** | | | | |
 | Panel | Common application layouts | | | |
 | Grid | Visual reference grid for object placement within a scene | | | |
