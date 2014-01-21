@@ -51,5 +51,5 @@ Components
 | ***Graphics***| | | | |
 | Badge | Number count that appears on top of an icon | | | [Badge sample](http://nebula.palm.com/enyojs/lib/mochi/samples/BadgeSample.html) |
 | ***Layout*** | | | | |
-| Panel | Common application layouts | | | |
-| Grid | Visual reference grid for object placement within a scene | | | |
+| Panel | Common application layouts | | | [Panels sample](http://nebula.palm.com/enyojs/lib/mochi/samples/PanelsSample.html) [ENYO-1605](https://enyojs.atlassian.net/browse/ENYO-1605) [ENYO-1437](https://enyojs.atlassian.net/browse/ENYO-1437) |
+| Grid | Visual reference grid for object placement within a scene | | | [ENYO-1324](https://enyojs.atlassian.net/browse/ENYO-1324) |
