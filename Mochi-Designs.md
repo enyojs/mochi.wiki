@@ -1,8 +1,8 @@
-Components
+Components - [Master PNG](http://enyojs.com/mochi/Mochi%2020120718_Master%20Widgets.png)
 
 | Component | Description | Red lines | Comps | Sample or Jira |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
-| ***Controls*** | | | [Master PNG](http://enyojs.com/mochi/Mochi%2020120718_Master%20Widgets.png) | |
+| ***Controls*** | | | | |
 | Button | A control that invokes an action | [PDF](http://enyojs.com/mochi/Mochi button redlines.pdf)  | [PNG](http://enyojs.com/mochi/Mochi button comps.png) | [Button sample](http://latest.enyojs.com/lib/mochi/samples/ButtonSample.html) |
 | Icon Button | Graphical control that invokes an action | | | [Icon button sample](http://latest.enyojs.com/lib/mochi/samples/IconButtonSample.html) |
 | Toggle button | A control that looks like a switch with labels for two states| [PDF](http://enyojs.com/mochi/Mochi toggle button redlines.pdf)  | [Off-PNG](http://enyojs.com/mochi/Mochi toggle off comps.png) [On-PNG](http://enyojs.com/mochi/Mochi toggle on comps.png) | [Toggle button sample](http://latest.enyojs.com/lib/mochi/samples/ToggleButtonSample.html) |
