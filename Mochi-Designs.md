@@ -3,33 +3,33 @@ Components
 | Component | Description | Red lines | Comps | Sample or Jira |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | ***Controls*** | | | | |
-| Button | A control that invokes an action | | | [Button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ButtonSample.html) |
-| Icon Button | Graphical control that invokes an action | | | [Icon button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/IconButtonSample.html) |
-| Toggle button | A control that looks like a switch with labels for two states| | | [Toggle button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ToggleButtonSample.html) |
-| Checkbox | A box that shows or hides a checkmark when selected | | | [Checkbox sample](http://nebula.palm.com/enyojs/lib/mochi/samples/CheckboxSample.html) |
-| Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | [Radio button sample](http://nebula.palm.com/enyojs/lib/mochi/samples/RadioButtonSample.html) |
-| View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | [View selector sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ViewSelectButtonSample.html) |
+| Button | A control that invokes an action | [PDF](http://enyojs.com/mochi/Mochi button redlines.pdf)  | [PNG](http://enyojs.com/mochi/Mochi button comps.png) | [Button sample](http://latest.enyojs.com/lib/mochi/samples/ButtonSample.html) |
+| Icon Button | Graphical control that invokes an action | | | [Icon button sample](http://latest.enyojs.com/lib/mochi/samples/IconButtonSample.html) |
+| Toggle button | A control that looks like a switch with labels for two states| [PDF](http://enyojs.com/mochi/Mochi toggle button redlines.pdf)  | [ON PNG](http://enyojs.com/mochi/Mochi toggle off comps.png) [OFF PNG](http://enyojs.com/mochi/Mochi toggle on comps.png) | [Toggle button sample](http://latest.enyojs.com/lib/mochi/samples/ToggleButtonSample.html) |
+| Checkbox | A box that shows or hides a checkmark when selected | | | [Checkbox sample](http://latest.enyojs.com/lib/mochi/samples/CheckboxSample.html) |
+| Radio button | A method for selecting one value from a set; Selecting one option releases the previous selection | | | [Radio button sample](http://latest.enyojs.com/lib/mochi/samples/RadioButtonSample.html) |
+| View selector | A group of related buttons that act on content within a scene; Selecting one button releases the previous selection | | | [View selector sample](http://latest.enyojs.com/lib/mochi/samples/ViewSelectButtonSample.html) |
 | Tabs | A selection method for navigating between multiple panels/screens | | | [ENYO-3746](https://enyojs.atlassian.net/browse/ENYO-3746) |
-| Slider | A control that presents a range of selection options in the form of a horizontal slider and control knob | | | [Slider sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SliderSample.html) |
+| Slider | A control that presents a range of selection options in the form of a horizontal slider and control knob | | | [Slider sample](http://latest.enyojs.com/lib/mochi/samples/SliderSample.html) |
 | Date, Time, Number Picker | A method for selecting a value such as integers, dates, or time. | | | [ENYO-804](https://enyojs.atlassian.net/browse/ENYO-804) |
 | Picker | A method for selecting between a discreet set of values. Selection state is saved. | | | [ENYO-861](https://enyojs.atlassian.net/browse/ENYO-861) |
 | Menu | A method for selecting between a discreet set of values. Selection state is not saved. | | | [ENYO-860](https://enyojs.atlassian.net/browse/ENYO-860) |
 | Addressing Widget | A method for selecting contacts | | | [ENYO-1608](https://enyojs.atlassian.net/browse/ENYO-1608) |
 | Image Edit | A method for cropping or resizing an image | | | [ENYO-3747](https://enyojs.atlassian.net/browse/ENYO-3747) |
 | ***Inputs*** | | | | |
-| Input | A text box | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
-| Rich text | An input control supporting rich text entry (see [Input) | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
-| Text area | A multi-line region for input | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
-| Search field | Input field that accepts text for filtering or searching | | | [Input sample](http://nebula.palm.com/enyojs/lib/mochi/samples/InputSample.html) |
+| Input | A text box | | | [Input sample](http://latest.enyojs.com/lib/mochi/samples/InputSample.html) |
+| Rich text | An input control supporting rich text entry (see [Input) | | | [Input sample](http://latest.enyojs.com/lib/mochi/samples/InputSample.html) |
+| Text area | A multi-line region for input | | | [Input sample](http://latest.enyojs.com/lib/mochi/samples/InputSample.html) |
+| Search field | Input field that accepts text for filtering or searching | | | [Input sample](http://latest.enyojs.com/lib/mochi/samples/InputSample.html) |
 | ***Containers***| | | | |
-| Header | Title area for a scene; may contain controls. | | | [Header sample](http://nebula.palm.com/enyojs/lib/mochi/samples/HeaderSample.html) |
+| Header | Title area for a scene; may contain controls. | | | [Header sample](http://latest.enyojs.com/lib/mochi/samples/HeaderSample.html) |
 | Footer | Footer for a scene; typically contains controls. | | | [ENYO-1501](https://enyojs.atlassian.net/browse/ENYO-1501) |
 | Toolbar | A horizontal control containing UI controls | | | [ENYO-3748](https://enyojs.atlassian.net/browse/ENYO-3748) |
 | Light Collapsible Divider | A collapsible divider | | | [ENYO-1439](https://enyojs.atlassian.net/browse/ENYO-1439) |
 | Heavy Collapsible Divider | A collapsible drawer (aka accordion) | | | [ENYO-1052](https://enyojs.atlassian.net/browse/ENYO-1052) |
 | Navigable Divider | Pinned dividers that auto-scroll content when tapped | | | [ENYO-1577](https://enyojs.atlassian.net/browse/ENYO-1577) |
 | Groupbox | A list container | | | [ENYO-1051](https://enyojs.atlassian.net/browse/ENYO-1051) |
-| Contextual pop-up | A container that displays content over other content; Appears near the point of initiation| | | [Contextual popup sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ContextualPopupSample.html) |
+| Contextual pop-up | A container that displays content over other content; Appears near the point of initiation| | | [Contextual popup sample](http://latest.enyojs.com/lib/mochi/samples/ContextualPopupSample.html) |
 | Shade pop-up | A container that slides down from the top of the screen. Appears over other content. | | | [ENYO-3749](https://enyojs.atlassian.net/browse/ENYO-3749) |
 | Tool tip | A method for presenting contextual information on mouse hover | | | [ENYO-862](https://enyojs.atlassian.net/browse/ENYO-862) |
 | ***Lists*** | | | | |
@@ -41,15 +41,15 @@ Components
 | Scrollbar | A method for scrolling a list | | | [ENYO-1579](https://enyojs.atlassian.net/browse/ENYO-1579) |
 | Selected List Item | Selected state for an List Item | | | [ENYO-1739](https://enyojs.atlassian.net/browse/ENYO-1739) |
 | ***Progress*** | | | | |
-| Spinner | An indicator for activity state. Two sizes: large, small | | | [Spinner sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SpinnerSample.html) |
+| Spinner | An indicator for activity state. Two sizes: large, small | | | [Spinner sample](http://latest.enyojs.com/lib/mochi/samples/SpinnerSample.html) |
 | Activity button | A button containing a small spinner | | | [ENYO-1414](https://enyojs.atlassian.net/browse/ENYO-1414) |
-| Progress bar | A control that shows the current progress of a process in a horizontal bar | | | [Progress bar sample](http://nebula.palm.com/enyojs/lib/mochi/samples/ProgressSample.html) |
+| Progress bar | A control that shows the current progress of a process in a horizontal bar | | | [Progress bar sample](http://latest.enyojs.com/lib/mochi/samples/ProgressSample.html) |
 | Progress button | A control that shows the progress of a process within a button. The button provides controls for pausing and resuming the process | | | [ENYO-816](https://enyojs.atlassian.net/browse/ENYO-816) |
 | Progress bar item | A progress indicator that appears as a list item | | | [ENYO-815](https://enyojs.atlassian.net/browse/ENYO-815) |
-| Slider | A progress slider (e.g. as used in volume controls) | | | [Slider sample](http://nebula.palm.com/enyojs/lib/mochi/samples/SliderSample.html) |
+| Slider | A progress slider (e.g. as used in volume controls) | | | [Slider sample](http://latest.enyojs.com/lib/mochi/samples/SliderSample.html) |
 | Dual progress slider | A dual progress slider (e.g. in YouTube, display what's currently playing and what's buffering) | | | [ENYO-1067](https://enyojs.atlassian.net/browse/ENYO-1067) |
 | ***Graphics***| | | | |
-| Badge | Number count that appears on top of an icon | | | [Badge sample](http://nebula.palm.com/enyojs/lib/mochi/samples/BadgeSample.html) |
+| Badge | Number count that appears on top of an icon | | | [Badge sample](http://latest.enyojs.com/lib/mochi/samples/BadgeSample.html) |
 | ***Layout*** | | | | |
-| Panel | Common application layouts | | | [Panels sample](http://nebula.palm.com/enyojs/lib/mochi/samples/PanelsSample.html) [ENYO-1605](https://enyojs.atlassian.net/browse/ENYO-1605) [ENYO-1437](https://enyojs.atlassian.net/browse/ENYO-1437) |
+| Panel | Common application layouts | | | [Panels sample](http://latest.enyojs.com/lib/mochi/samples/PanelsSample.html) [ENYO-1605](https://enyojs.atlassian.net/browse/ENYO-1605) [ENYO-1437](https://enyojs.atlassian.net/browse/ENYO-1437) |
 | Grid | Visual reference grid for object placement within a scene | | | [ENYO-1324](https://enyojs.atlassian.net/browse/ENYO-1324) |
