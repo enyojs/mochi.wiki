@@ -33,13 +33,13 @@ Components - [Master PNG](http://enyojs.com/mochi/Mochi%2020120718_Master%20Widg
 | Shade pop-up | A container that slides down from the top of the screen. Appears over other content. | [PDF1](http://enyojs.com/mochi/Mochi%20shade%20popups%20redlines.pdf) [PDF2](http://enyojs.com/mochi/Mochi%20shade%20popups%20wireframes.pdf) |  | [ENYO-3749](https://enyojs.atlassian.net/browse/ENYO-3749) |
 | Tool tip | A method for presenting contextual information on mouse hover | | | [ENYO-862](https://enyojs.atlassian.net/browse/ENYO-862) |
 | ***Lists*** |  |  | | |
-| List | A list of items, includes behavior for: scrolling, reordering, multiselect, filtering, pull-down (eg to refresh), jumping (alpha or other category), lazy loading, with dividers, individual list items (standard, swipe-able, draggable, editable, expandable) |  |  | [ENYO-1149](https://enyojs.atlassian.net/browse/ENYO-1149) |
-| Horizontal List | Horizontal list; includes carousels. |  |  | [ENYO-1578](https://enyojs.atlassian.net/browse/ENYO-1578) |
-| Divider | A method for dividing a list; Dividers can be A-Z or labeled. |  |  | [ENYO-1435](https://enyojs.atlassian.net/browse/ENYO-1435) |
-| Scroll fade | A visual element within a list that indicates scrollability |  |  | [ENYO-1738](https://enyojs.atlassian.net/browse/ENYO-1738) |
-| Scroll indicator | Visual affordance indicating position within a list or grid _(combine with scroll bar?)_ |  |  | [ENYO-3750](https://enyojs.atlassian.net/browse/ENYO-3750) |
-| Scrollbar | A method for scrolling a list |  |  | [ENYO-1579](https://enyojs.atlassian.net/browse/ENYO-1579) |
-| Selected List Item | Selected state for an List Item |  |  | [ENYO-1739](https://enyojs.atlassian.net/browse/ENYO-1739) |
+| List | A list of items, includes behavior for: scrolling, reordering, multiselect, filtering, pull-down (eg to refresh), jumping (alpha or other category), lazy loading, with dividers, individual list items (standard, swipe-able, draggable, editable, expandable) | [PDF1](http://enyojs.com/mochi/Mochi%20lists%20wireframes.pdf) [PDF2](http://enyojs.com/mochi/Mochi%20list%20redlines.pdf) | | [ENYO-1149](https://enyojs.atlassian.net/browse/ENYO-1149) |
+| Horizontal List | Horizontal list; includes carousels. | | | [ENYO-1578](https://enyojs.atlassian.net/browse/ENYO-1578) |
+| Divider | A method for dividing a list; Dividers can be A-Z or labeled. | [PDF](http://enyojs.com/mochi/Mochi%20divider%20redlines.pdf) | [PNG](http://enyojs.com/mochi/Mochi%20divider%20comps.png) | [ENYO-1435](https://enyojs.atlassian.net/browse/ENYO-1435) |
+| Scroll fade | A visual element within a list that indicates scrollability | [PDF](http://enyojs.com/mochi/Mochi%20scroll%20fade%20redlines.pdf) | [PNG](http://enyojs.com/mochi/Mochi%20scrollfade%20comps.png) | [ENYO-1738](https://enyojs.atlassian.net/browse/ENYO-1738) |
+| Scroll indicator | Visual affordance indicating position within a list or grid _(combine with scroll bar?)_ | | | [ENYO-3750](https://enyojs.atlassian.net/browse/ENYO-3750) |
+| Scrollbar | A method for scrolling a list | [PDF](http://enyojs.com/mochi/Mochi%20scrollbar%20redlines.pdf) | [PNG](http://enyojs.com/mochi/Mochi%20scrollbar%20comps.png) | [ENYO-1579](https://enyojs.atlassian.net/browse/ENYO-1579) |
+| Selected List Item | Selected state for an List Item | [PDF](http://enyojs.com/mochi/Mochi%20selected%20list%20item%20redlines.pdf) | | [ENYO-1739](https://enyojs.atlassian.net/browse/ENYO-1739) |
 | ***Progress*** |  |  | | |
 | Spinner | An indicator for activity state. Two sizes: large, small |  |  | [Spinner sample](http://latest.enyojs.com/lib/mochi/samples/SpinnerSample.html) |
 | Activity button | A button containing a small spinner |  |  | [ENYO-1414](https://enyojs.atlassian.net/browse/ENYO-1414) |
